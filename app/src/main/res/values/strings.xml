@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">LifeDrop</string>
+    <string name="tagline">Donate Blood, Save Lives</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_find">Find</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_camps">Camps</string>
+    <string name="nav_more">More</string>
+    <string name="cta_find_donors">Find Blood Donors</string>
+    <string name="cta_become_donor">Become a Donor</string>
+    <string name="cta_call_donor">Call Donor</string>
+    <string name="cta_emergency_request">Emergency Blood Request</string>
+    <string name="privacy_phone_protected">Phone protected</string>
+    <string name="local_mode_banner">On-device mode: Records are saved locally on this device. Enable Firebase in AI Studio to sync across devices.</string>
+    <string name="eligibility_reminder">Medical eligibility (age 18–65, weight ≥ 45 kg, 90-day gap since last donation, hemoglobin check) must be confirmed by a licensed doctor before donating.</string>
+    <string name="helpline_number">104</string>
+    <string name="support_email">support@lifedrop.in</string>
+</resources>
